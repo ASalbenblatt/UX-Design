@@ -1,0 +1,36 @@
+:root {
+  --accent-color: #ff9b4e;
+  --light-accent: #fce3cf;
+}
+
+main {
+  margin: 0 128px;
+}
+
+h1 {
+  font-family: 'Mouse Memoirs', sans-serif;
+  font-weight: 400;
+  font-size: 6rem;
+  color: var(--light-accent);
+  -webkit-text-stroke: 1px var(--accent-color);
+  text-shadow: 5px 4px var(--accent-color);
+  margin: 0 128px;
+}
+
+h2 {
+  font-family: 'Mouse Memoirs', sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+}
+
+h3 {
+  font-family: 'cause', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+p {
+  font-family: 'cause', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+}
